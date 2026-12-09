@@ -14,3 +14,12 @@
 #contact-form .form-note{font-size:.78rem;line-height:1.55;margin:2px 0 0;color:#9eacc5}
 #contact-form #form-status{min-height:1em}
 @media(max-width:520px){#contact-form .form-grid{grid-template-columns:minmax(0,1fr);gap:16px}#contact-form .field.full{grid-column:1}#contact-form .field.full>.btn{width:100%}}
+
+/* Explicit contact form field stacking */
+#contact-form .form-grid>.field{display:grid!important;grid-template-columns:minmax(0,1fr)!important;grid-auto-flow:row!important;align-items:stretch!important;gap:8px!important;width:100%!important;min-width:0!important}
+#contact-form .form-grid>.field>label{display:block!important;width:100%!important;grid-column:1!important}
+#contact-form .form-grid>.field>input,#contact-form .form-grid>.field>select,#contact-form .form-grid>.field>textarea{grid-column:1!important;display:block!important;width:100%!important;max-width:100%!important;min-height:49px!important;background:#0c1629!important;color:#eef3ff!important;border:1px solid #3b4d6b!important;border-radius:9px!important;padding:13px 14px!important}
+#contact-form .form-grid>.field.full{grid-column:1/-1!important}
+#contact-form .form-grid>.field>textarea{min-height:155px!important}
+#contact-form .form-grid>.field>.btn{justify-self:start!important}
+@media(max-width:640px){#contact-form .form-grid{grid-template-columns:minmax(0,1fr)!important}#contact-form .form-grid>.field.full{grid-column:1!important}}
